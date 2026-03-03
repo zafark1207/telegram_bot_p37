@@ -3,6 +3,7 @@ from pydantic_settings import BaseSettings
 
 
 class Settings(BaseSettings):
+    TELEGRAM_TOKEN: str = Field()
     POSTGRES_USER: str = Field()
     POSTGRES_PASSWORD: str = Field()
     POSTGRES_HOST: str = Field()
